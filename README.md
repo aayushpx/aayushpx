@@ -29,12 +29,12 @@ Computer Science + Data Science · Massey University & IIT Madras · New Zealand
 <!--LIVE:START-->
 ```text
 ┌─ LIVE FEED ─────────────────────────────────────────────────────────────────────────┐
-  last commit   aayushpx.github.io: Replace astro page, delete desk.astro (16d ago)
-  streak        3 days                                                             
+  last commit   aayushpx.github.io: Replace astro page, delete desk.astro (17d ago)
+  streak        0 days                                                             
   commits       30 this month                                                      
   active repos  5 in last 30 days                                                  
   recent work   C · JavaScript · TypeScript                                        
-  as of         2026-12-05 15:17 UTC                                               
+  as of         2026-12-06 15:20 UTC                                               
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
 <!--LIVE:END-->
